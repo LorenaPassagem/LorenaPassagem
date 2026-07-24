@@ -16,5 +16,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-:computer: Analista de Dados | Especialista em Power BI + SQL Server — transformando relatórios em decisões estratégicas para operações de saúde.
+:computer: Analista de Dados | Especialista em Power BI + SQL Server + Python — transformando relatórios em decisões estratégicas para operações de saúde.
 👩‍🎓 Formada em Análise de Desenvolvimento de Sistemas | Unicarioca
